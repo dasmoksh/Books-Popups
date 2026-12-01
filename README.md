@@ -50,4 +50,4 @@ This project is actively maintained and open to future improvements.
 
 ## 📄 License
 
-This project is licensed under the **GNU General Public License (GPL)**.
+This project is licensed under the **MIT LICENSE**.
